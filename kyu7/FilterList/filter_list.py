@@ -1,3 +1,9 @@
+"""
+    We have needed to create a function that 
+    filter a list of integers from any type
+    and keeps the integers !
+
+    """
 def filter_list(l: list):
 
     filtered_list:list[int, str] = []
